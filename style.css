@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #000000, #1a1a1a, #2c5364);
+    color:white;
+    overflow-x:hidden;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:15px;
+    text-align:center;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+}
+
+nav a{
+    color:gold;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav a:hover{
+    text-shadow:0 0 15px gold;
+}
+
+.container{
+    text-align:center;
+    padding:50px;
+    border-radius:20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 40px rgba(255,215,0,0.4);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+h1{
+    font-size:2.8rem;
+    background: linear-gradient(90deg, gold, #fff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation: glow 2s infinite alternate;
+}
+
+p{
+    margin-top:20px;
+    font-size:1.2rem;
+}
+
+button{
+    margin-top:30px;
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    background:gold;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 30px gold;
+}
+
+@keyframes glow{
+    from{ text-shadow:0 0 10px gold;}
+    to{ text-shadow:0 0 40px gold;}
+}
+
+@keyframes fadeIn{
+    from{ opacity:0; transform:translateY(30px);}
+    to{ opacity:1; transform:translateY(0);}
+}
